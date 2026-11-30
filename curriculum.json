@@ -1,0 +1,242 @@
+{
+  "title": "Driving Theory Learning",
+  "start": "2026-12-01",
+  "weeks": [
+    {
+      "week": 1,
+      "theme": "The test, signs and speed"
+    },
+    {
+      "week": 2,
+      "theme": "Rules of the road"
+    },
+    {
+      "week": 3,
+      "theme": "Safety and awareness"
+    },
+    {
+      "week": 4,
+      "theme": "Your vehicle and motorways"
+    },
+    {
+      "week": 5,
+      "theme": "Hazards and emergencies"
+    },
+    {
+      "week": 6,
+      "theme": "Revision and test day"
+    }
+  ],
+  "lessons": [
+    {
+      "day": 1,
+      "week": 1,
+      "slug": "day-01-theory-test-explained",
+      "title": "The theory test explained, and how to book",
+      "published": true
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "slug": "day-02-road-signs-shapes",
+      "title": "Road signs: shapes and colours",
+      "published": true
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "slug": "day-03-road-markings",
+      "title": "Road markings",
+      "published": false
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "slug": "day-04-lights-signals",
+      "title": "Traffic lights, signals and police signals",
+      "published": false
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "slug": "day-05-speed-stopping",
+      "title": "Speed limits and stopping distances",
+      "published": false
+    },
+    {
+      "day": 6,
+      "week": 2,
+      "slug": "day-06-hierarchy-road-users",
+      "title": "The hierarchy of road users",
+      "published": false
+    },
+    {
+      "day": 7,
+      "week": 2,
+      "slug": "day-07-junctions-roundabouts",
+      "title": "Junctions and roundabouts",
+      "published": false
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "slug": "day-08-overtaking-lanes",
+      "title": "Overtaking and lane discipline",
+      "published": false
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "slug": "day-09-pedestrian-crossings",
+      "title": "Pedestrian crossings",
+      "published": false
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "slug": "day-10-parking-waiting",
+      "title": "Parking, waiting and loading rules",
+      "published": false
+    },
+    {
+      "day": 11,
+      "week": 3,
+      "slug": "day-11-alertness",
+      "title": "Alertness: phones, distractions and tiredness",
+      "published": false
+    },
+    {
+      "day": 12,
+      "week": 3,
+      "slug": "day-12-attitude",
+      "title": "Attitude: courtesy, following distance and road rage",
+      "published": false
+    },
+    {
+      "day": 13,
+      "week": 3,
+      "slug": "day-13-safety-margins-weather",
+      "title": "Safety margins: rain, ice, fog and wind",
+      "published": false
+    },
+    {
+      "day": 14,
+      "week": 3,
+      "slug": "day-14-vulnerable-road-users",
+      "title": "Vulnerable road users",
+      "published": false
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "slug": "day-15-other-vehicles",
+      "title": "Other types of vehicle: lorries, buses, motorcycles, trams",
+      "published": false
+    },
+    {
+      "day": 16,
+      "week": 4,
+      "slug": "day-16-vehicle-safety-checks",
+      "title": "Safety and your vehicle: checks, tyres and lights",
+      "published": false
+    },
+    {
+      "day": 17,
+      "week": 4,
+      "slug": "day-17-vehicle-handling",
+      "title": "Vehicle handling and eco-safe driving",
+      "published": false
+    },
+    {
+      "day": 18,
+      "week": 4,
+      "slug": "day-18-motorway-rules",
+      "title": "Motorway rules and smart motorways",
+      "published": false
+    },
+    {
+      "day": 19,
+      "week": 4,
+      "slug": "day-19-loading-towing-children",
+      "title": "Vehicle loading, towing and child seats",
+      "published": false
+    },
+    {
+      "day": 20,
+      "week": 4,
+      "slug": "day-20-documents",
+      "title": "Documents: licence, insurance, MOT and tax",
+      "published": false
+    },
+    {
+      "day": 21,
+      "week": 5,
+      "slug": "day-21-incidents-first-aid",
+      "title": "Incidents, accidents and first aid",
+      "published": false
+    },
+    {
+      "day": 22,
+      "week": 5,
+      "slug": "day-22-breakdowns-tunnels-crossings",
+      "title": "Breakdowns, tunnels and level crossings",
+      "published": false
+    },
+    {
+      "day": 23,
+      "week": 5,
+      "slug": "day-23-hazard-awareness",
+      "title": "Hazard awareness: reading the road",
+      "published": false
+    },
+    {
+      "day": 24,
+      "week": 5,
+      "slug": "day-24-hazard-perception-scoring",
+      "title": "Hazard perception: how the scoring works",
+      "published": false
+    },
+    {
+      "day": 25,
+      "week": 5,
+      "slug": "day-25-hazard-perception-practice",
+      "title": "Hazard perception: practice techniques",
+      "published": false
+    },
+    {
+      "day": 26,
+      "week": 6,
+      "slug": "day-26-alcohol-drugs-medicines",
+      "title": "Alcohol, drugs and medicines",
+      "published": false
+    },
+    {
+      "day": 27,
+      "week": 6,
+      "slug": "day-27-numbers-to-remember",
+      "title": "Revision: numbers to remember",
+      "published": false
+    },
+    {
+      "day": 28,
+      "week": 6,
+      "slug": "day-28-tricky-signs-markings",
+      "title": "Revision: tricky signs and markings",
+      "published": false
+    },
+    {
+      "day": 29,
+      "week": 6,
+      "slug": "day-29-mock-test-strategy",
+      "title": "Mock test strategy",
+      "published": false
+    },
+    {
+      "day": 30,
+      "week": 6,
+      "slug": "day-30-test-day",
+      "title": "Test day and what comes next",
+      "published": false
+    }
+  ]
+}
